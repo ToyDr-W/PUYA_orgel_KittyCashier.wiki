@@ -52,6 +52,7 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 | **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
 | **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
 | **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
+| **orgel.?** | オルゴールエンジン部 | `orgel.h`、`orgel.inc`、`orgel.c` |
 
 ---
 
