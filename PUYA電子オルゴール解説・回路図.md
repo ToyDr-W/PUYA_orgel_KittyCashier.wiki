@@ -16,15 +16,14 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 ---
 
 ## 🛠 プロジェクトの概要と特徴
-市販モジュール（YUSIJIE-H1）では対応できなかった「ホーホケキョ」という鳴き声の実現を目指し、マイコン換装による実装を行いました。
-
-- **orgel_SW_F002A_16_NATURE** : 16ピンPY32F002Aを採用、「ホーホケキョ」の鳴き声は SPIフラッシュに収録。
+「キティちゃん たのしいおかいものスーパーマーケット」のキャラクター音声再生を目指し、マイコン換装による試作を行いました。
+- **orgel_SW_F002A_16** : 16ピンPY32F002Aを採用、「キティちゃん」の音声は SPIフラッシュに収録。
 - **特上レベルの音質**：SYSCLK 48MHz、PWM周期は 21μs、PWMステップ数 999 などの優れた設計。
-- **楽しく遊べる設計**：タクトSW、CVDタッチセンス、LED点滅をサポート。
-- **省エネ・省コスト**：電力消費効率に優れた BTL=3 出力で、100均のおにぎり容器に収まる省スペース設計。
+- **楽しく遊べる設計**：各種SW、CVDタッチセンス、LED点滅をサポート。
+- **省エネ・省コスト**：電力消費効率に優れた`BTL=3`出力で、100均のままごとスキャナーレジスター に収まる省スペース設計。
 
 <p align="center">
-<img alt="251002_NAture (2)" src="https://github.com/user-attachments/assets/0476beb9-4562-4b9c-b7d3-7e2e37b254ad" width="45%">
+<img width="45%" alt="251213_super (0)" src="https://github.com/user-attachments/assets/f838c136-ee09-460b-88b5-45808f21da3f" />
 </p>
 
 ---
@@ -34,7 +33,6 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 
 - **操作制御入力**：各種SW、CVDタッチセンスによる操作制御をサポート。
 - **音声出力モード**: `BTL=3` （差動出力による大音量・高効率化、ブリッジICのブレーキ出力）で歯切れ良い音質。
-- **コンカレント再生**: 電子オルゴールとコンカレントに音声再生、個別に音量調整が可能。
 - **インジケータ**: LED 1個搭載（稼働時にインターバル点滅）。
 
 ---
@@ -66,7 +64,7 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 ### ⚙ 回路図 (Circuit Schematic)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/966e4f2a-4537-497e-960d-8edc3a5c2fe4" alt="回路図 (Circuit Schematic)" width="80%">
+<img width="80%" alt="orgel_F002A_16_KittyCashier" src="https://github.com/user-attachments/assets/97a1140c-79fe-4910-a78b-df924dae186e" />
   <br>
   <em>▲ orgel_F002A_16_KittyCashier 回路図</em>
 </p>
