@@ -115,11 +115,8 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 <details>
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
-### 📄 更新情報
-- **2026/1/12 (Rev 1.2)**: 一部バグ修正とアップデート。
-- **2026/1/9 (Rev 1.1)**: 本番用にCVDタッチセンスを再調整。
-- **2026/1/7*: 初版リリース。SW1、CVD0による入力操作 および LED点滅確認。
-
+### 📄 本リポジトリの更新情報
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 </details>
 
 ---
