@@ -29,7 +29,7 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 <p align="center">
 <a href="https://youtu.be/clbYnFssXDQ?si=nvBzV3k7mjIYtbYP"><img width="45%" alt="251213_super (0)" src="https://github.com/user-attachments/assets/f838c136-ee09-460b-88b5-45808f21da3f" />
 <br>
-<em>動作確認は、コチラ ↗</em></a>
+<em>▶️ YouTubeで動作確認動画を再生する ↗</em>
 </p>
 
 ---
@@ -110,7 +110,7 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
   <a href="https://youtu.be/cwg11GPm2u4?si=OB2P8uufXGO93wEJ">
 <img width="45%" alt="260107_Scanner" src="https://github.com/user-attachments/assets/820bbc12-0266-4113-a2ca-27c084c8bb87" />
   <br>
-       <br>▶️ YouTubeで動作確認動画を再生する
+       <br><em>▶️ YouTubeで動作確認動画を再生する ↗</em>
   </a>
 </p>
 
