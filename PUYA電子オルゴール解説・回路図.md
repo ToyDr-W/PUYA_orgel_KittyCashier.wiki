@@ -27,7 +27,9 @@ Welcome to the PUYA_orgel_KittyCashier wiki!
 - **省エネ・省コスト**：電力消費効率に優れた`BTL=3`出力で、100均のままごとスキャナーレジスター に収まる省スペース設計。
 
 <p align="center">
-<img width="45%" alt="251213_super (0)" src="https://github.com/user-attachments/assets/f838c136-ee09-460b-88b5-45808f21da3f" />
+<a href="https://youtu.be/clbYnFssXDQ?si=nvBzV3k7mjIYtbYP"><img width="45%" alt="251213_super (0)" src="https://github.com/user-attachments/assets/f838c136-ee09-460b-88b5-45808f21da3f" />
+<br>
+<em>動作確認は、コチラ ↗</em></a>
 </p>
 
 ---
